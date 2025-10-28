@@ -1,0 +1,1 @@
+# Official Website of "Towards Pixel-level VLM Perception via Simple Points Prediction"

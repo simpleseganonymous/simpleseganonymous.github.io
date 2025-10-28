@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+    content="Offcial website of 'Towards Pixel-Level VLM Perception via Simple Points Prediction'">
+  <meta name="keywords" content="SimpleSeg">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>SimpleSeg</title>
+
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-MRQC0YFE17');
+</script>
+
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script type="text/javascript" src="https://code.jquery.com/jquery-1.11.0.min.js"></script>
+  <script type="text/javascript" src="https://code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+  <script src="https://unpkg.com/interactjs/dist/interact.min.js"></script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" type="text/css" href="./static/slick/slick.css" />
+  <link rel="stylesheet" type="text/css" href="./static/slick/slick-theme.css" />
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+
+<body>
+
+  <style>
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+  </style>
+
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container">
+        
+        <div class="container has-text-centered">
+          
+          <h1 class="title is-1 publication-title">
+            Towards Pixel-Level VLM Perception<br> via Simple Points Prediction
+          </h1>
+ 
+          <div class="is-size-4">
+            <span class="author-block"><b></b></span>
+          </div>
+         
+          <br>
+          <br>
+          <br>
+
+          <div class="is-size-3 publication-authors">
+            <span class="author-block"><b>Anonymous</b>. </span> <br>
+            <span class="author-block"><b>Under Review</b>. </span>
+            <br>
+          </div>
+
+          <br>
+          <br>
+          <br>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <!-- PDF Link. -->
+
+              <span class="link-block">
+                <a href="" 
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>Arxiv</span>
+                </a>
+              </span>
+
+              <span class="link-block">
+                <a href=""
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                </a>
+              </span>
+
+              <span class="link-block">
+                <a href=""
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span>🤗 Models</span>
+                </a>
+              </span>
+
+              <span class="link-block">
+                <a href=""
+                  class="external-link button is-normal is-rounded is-dark">
+                  <span>🤗 Demo</span>
+                </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="section">
+    <div class="container is-max-desktop">
+
+      <!-- Abstract. -->
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3" style="color: #222222; margin-bottom: 2rem;">Abstract</h2>
+
+          <div class="content has-text-justified" style="background: linear-gradient(135deg, #2a2a2a 0%, #3a3a3a 100%); padding: 2.5rem; border-radius: 20px; box-shadow: 0 8px 32px rgba(0,0,0,0.3); border-left: 5px solid #4a9eff;">
+            <p style="font-size: 1.1rem; line-height: 1.8; color: #e0e0e0;">
+              We present <b style="color: #4a9eff;">SimpleSeg</b>, a strikingly simple yet highly effective approach to endow Multimodal Large Language Models (MLLMs) with native pixel-level perception.
+              Our method reframes segmentation as a simple sequence generation problem: the model directly predicts <b style="color: #4a9eff;">sequence of points</b> (textual coordinates) delineating object boundaries, entirely within its language space.
+              To achieve high fidelity, we introduce a two-stage SFT→RL training pipeline, where Reinforcement Learning with an IoU-based reward refines the point sequences to accurately match ground-truth contours. 
+              We find that <b style="color: #4a9eff;">the standard MLLM architecture possesses a strong, inherent capacity for low-level perception</b> that can be unlocked without any specialized architecture. On segmentation benchmarks, SimpleSeg achieves performance that is comparable to, and often surpasses, methods relying on complex, task-specific designs. 
+              This work lays out that precise spatial understanding can emerge from simple point prediction, challenging the prevailing need for auxiliary components and paving the way for more unified and capable VLMs.
+            </p>
+          </div>
+          <div class="container is-max-desktop" style="margin-top: 3rem;">
+            <div style="border-radius: 15px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.15);">
+              <img src="./static/documents/method.png" alt="Method Overview" style="width: 100%; height: auto; display: block;">
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--/ Abstract. -->
+  </section>
+
+  <section class="section">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3" style="color: #222222; margin-bottom: 2rem;">Key Benefits</h2>
+          <div class="content has-text-justified" style="background: linear-gradient(135deg, #2a2a2a 0%, #3a3a3a 100%); padding: 2rem; border-radius: 16px; box-shadow: 0 6px 24px rgba(0,0,0,0.25); border-left: 4px solid #4a9eff;">
+            <ul style="color: #e0e0e0; line-height: 1.8; margin-left: 1.25rem;">
+              <li style="margin-bottom: 0.75rem;"><b style="color: #4a9eff;">Simplicity</b>: SimpleSeg requires no specialized modules and adheres to the standard MLLM architecture, it can be seamlessly and efficiently integrated as a new, core pre-training task for foundation models, similar to visual grounding.</li>
+              <li style="margin-bottom: 0.75rem;"><b style="color: #4a9eff;">Task Generality</b>: By framing segmentation as a text-generation problem, our approach is inherently flexible. The model can be easily adapted to a wide range of vision-language tasks that require precise spatial localization.</li>
+              <li><b style="color: #4a9eff;">Interpretable Output</b>: The model generates explicit, human-readable coordinate sequences instead of dense pixel masks. This transparency simplifies debugging and makes the output directly usable for downstream applications like interactive editing or tool use.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section results-section">
+    <div class="container is-max-desktop">
+
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3" style="color: #e0e0e0; margin-bottom: 3rem;">Visual Results</h2>
+
+          <div class="columns is-multiline" style="margin-top: 2rem;">
+            <div class="column is-6">
+              <div class="card" style="border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); overflow: hidden; background: #2a2a2a; border: 1px solid #444;">
+                <div class="card-header" style="padding: 1rem; background: #333; border-bottom: 1px solid #444;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #4a9eff; font-size: 1.1rem; margin: 0;">Complex Object Segmentation</p>
+                  <p class="has-text-centered" style="color: #e0e0e0; font-size: 0.9rem; margin: 0.5rem 0 0 0;"><b>User</b>: Show me the precise polygon of octopus in the image.</p>
+                </div>
+                <div class="card-image">
+                  <figure class="image">
+                    <img src="./static/documents/octopus.png" alt="octopus" style="border-radius: 0;">
+                  </figure>
+                </div>
+                <div class="card-content" style="padding: 1rem;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #e0e0e0;">Input Image</p>
+                </div>
+              </div>
+            </div>
+            <div class="column is-6">
+              <div class="card" style="border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); overflow: hidden; background: #2a2a2a; border: 1px solid #444;">
+                <div class="card-header" style="padding: 1rem; background: #333; border-bottom: 1px solid #444;">
+                  <!-- <p class="has-text-centered has-text-weight-semibold" style="color: #4a9eff; font-size: 1.1rem; margin: 0;">Precise Boundary Detection</p> -->
+                  <p class="has-text-centered" style="color: #e0e0e0; font-size: 0.9rem; margin: 0.5rem 0 0 0;"><b>SimpleSeg</b>: Sure, you can find it at [[[0.295, 0.204], [0.298, 0.225], ..., [0.456, 0.273], [0.412, 0.231], [0.358, 0.206]]].</p>
+                </div>
+                <div class="card-image">
+                  <figure class="image">
+                    <img src="./static/documents/octopus-result.jpeg" alt="octopus-result" style="border-radius: 0;">
+                  </figure>
+                </div>
+                <div class="card-content" style="padding: 1rem;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #e0e0e0;">Segmentation Result</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="columns is-multiline" style="margin-top: 2rem;">
+            <div class="column is-6">
+              <div class="card" style="border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); overflow: hidden; background: #2a2a2a; border: 1px solid #444;">
+                <div class="card-header" style="padding: 1rem; background: #333; border-bottom: 1px solid #444;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #4a9eff; font-size: 1.1rem; margin: 0;">Fine Detail Recognition</p>
+                  <p class="has-text-centered" style="color: #e0e0e0; font-size: 0.9rem; margin: 0.5rem 0 0 0;"><b>User</b>: Help me locate the polygon of bracelet in the image.</p>
+                </div>
+                <div class="card-image">
+                  <figure class="image">
+                    <img src="./static/documents/bracelet.jpeg" alt="bracelet" style="border-radius: 0;">
+                  </figure>
+                </div>
+                <div class="card-content" style="padding: 1rem;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #e0e0e0;">Input Image</p>
+                </div>
+              </div>
+            </div>
+            <div class="column is-6">
+              <div class="card" style="border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); overflow: hidden; background: #2a2a2a; border: 1px solid #444;">
+                <div class="card-header" style="padding: 1rem; background: #333; border-bottom: 1px solid #444;">
+                  <!-- <p class="has-text-centered has-text-weight-semibold" style="color: #4a9eff; font-size: 1.1rem; margin: 0;">High-Fidelity Segmentation</p> -->
+                  <p class="has-text-centered" style="color: #e0e0e0; font-size: 0.9rem; margin: 0.5rem 0 0 0;"><b>SimpleSeg</b>: [[[0.737, 0.324], [0.725, 0.316], [0.706, 0.316], ..., [0.739, 0.358], [0.744, 0.346], [0.743, 0.333]]].</p>
+                </div>
+                <div class="card-image">
+                  <figure class="image">
+                    <img src="./static/documents/bracelet-result.jpeg" alt="bracelet-result" style="border-radius: 0;">
+                  </figure>
+                </div>
+                <div class="card-content" style="padding: 1rem;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #e0e0e0;">Segmentation Result</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="columns is-multiline">
+            <div class="column is-6">
+              <div class="card" style="border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); overflow: hidden; background: #2a2a2a; border: 1px solid #444;">
+                <div class="card-header" style="padding: 1rem; background: #333; border-bottom: 1px solid #444;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #4a9eff; font-size: 1.1rem; margin: 0;">Geometric Contour Extraction</p>
+                  <p class="has-text-centered" style="color: #e0e0e0; font-size: 0.9rem; margin: 0.5rem 0 0 0;"><b>User</b>: Outline the curve in the image.</p>
+                </div>
+                <div class="card-image">
+                  <figure class="image">
+                    <img src="./static/documents/curve.jpg" alt="curve" style="border-radius: 0;">
+                  </figure>
+                </div>
+                <div class="card-content" style="padding: 1rem;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #e0e0e0;">Input Image</p>
+                </div>
+              </div>
+            </div>
+            <div class="column is-6">
+              <div class="card" style="border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); overflow: hidden; background: #2a2a2a; border: 1px solid #444;">
+                <div class="card-header" style="padding: 1rem; background: #333; border-bottom: 1px solid #444;">
+                  <!-- <p class="has-text-centered has-text-weight-semibold" style="color: #4a9eff; font-size: 1.1rem; margin: 0;">Smooth Contour Extraction</p> -->
+                  <p class="has-text-centered" style="color: #e0e0e0; font-size: 0.9rem; margin: 0.5rem 0 0 0;"><b>SimpleSeg</b>: Sure, [[[0.927, 0.399], [0.916, 0.388], [0.904, 0.401], ..., , [0.897, 0.534], [0.904, 0.534], [0.916, 0.466], [0.916, 0.438]]].</p>
+                </div>
+                <div class="card-image">
+                  <figure class="image">
+                    <img src="./static/documents/curve-result.jpeg" alt="curve-result" style="border-radius: 0;">
+                  </figure>
+                </div>
+                <div class="card-content" style="padding: 1rem;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #e0e0e0;">Segmentation Result</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="columns is-multiline">
+            <div class="column is-6">
+              <div class="card" style="border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); overflow: hidden; background: #2a2a2a; border: 1px solid #444;">
+                <div class="card-header" style="padding: 1rem; background: #333; border-bottom: 1px solid #444;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #4a9eff; font-size: 1.1rem; margin: 0;">Image Domain Generalization</p>
+                  <p class="has-text-centered" style="color: #e0e0e0; font-size: 0.9rem; margin: 0.5rem 0 0 0;"><b>User</b>: Please output the polygon coordinates of Aniya in the image.</p>
+                </div>
+                <div class="card-image">
+                  <figure class="image">
+                    <img src="./static/documents/aniya.jpeg" alt="curve" style="border-radius: 0;">
+                  </figure>
+                </div>
+                <div class="card-content" style="padding: 1rem;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #e0e0e0;">Input Image</p>
+                </div>
+              </div>
+            </div>
+            <div class="column is-6">
+              <div class="card" style="border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); overflow: hidden; background: #2a2a2a; border: 1px solid #444;">
+                <div class="card-header" style="padding: 1rem; background: #333; border-bottom: 1px solid #444;">
+                  <!-- <p class="has-text-centered has-text-weight-semibold" style="color: #4a9eff; font-size: 1.1rem; margin: 0;">Smooth Contour Extraction</p> -->
+                  <p class="has-text-centered" style="color: #e0e0e0; font-size: 0.9rem; margin: 0.5rem 0 0 0;"><b>SimpleSeg</b>: [[[0.533, 0.260], [0.525, 0.280], [0.483, 0.290], ..., [0.583, 0.310], [0.556, 0.306], [0.540, 0.286], [0.538, 0.268]]].</p>
+                </div>
+                <div class="card-image">
+                  <figure class="image">
+                    <img src="./static/documents/aniya-result.jpeg" alt="curve-result" style="border-radius: 0;">
+                  </figure>
+                </div>
+                <div class="card-content" style="padding: 1rem;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #e0e0e0;">Segmentation Result</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="columns is-multiline">
+            <div class="column is-6">
+              <div class="card" style="border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); overflow: hidden; background: #2a2a2a; border: 1px solid #444;">
+                <div class="card-header" style="padding: 1rem; background: #333; border-bottom: 1px solid #444;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #4a9eff; font-size: 1.1rem; margin: 0;">Input and Task Flexibility</p>
+                  <p class="has-text-centered" style="color: #e0e0e0; font-size: 0.9rem; margin: 0.5rem 0 0 0;"><b>User</b>: Show me the contour of the object at point [0.621, 0.592].</p>
+                </div>
+                <div class="card-image">
+                  <figure class="image">
+                    <img src="./static/documents/cat9-click.jpg" alt="curve" style="border-radius: 0;">
+                  </figure>
+                </div>
+                <div class="card-content" style="padding: 1rem;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #e0e0e0;">Input Image</p>
+                </div>
+              </div>
+            </div>
+            <div class="column is-6">
+              <div class="card" style="border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); overflow: hidden; background: #2a2a2a; border: 1px solid #444;">
+                <div class="card-header" style="padding: 1rem; background: #333; border-bottom: 1px solid #444;">
+                  <!-- <p class="has-text-centered has-text-weight-semibold" style="color: #4a9eff; font-size: 1.1rem; margin: 0;">Smooth Contour Extraction</p> -->
+                  <p class="has-text-centered" style="color: #e0e0e0; font-size: 0.9rem; margin: 0.5rem 0 0 0;"><b>SimpleSeg</b>: [[[0.700, 0.535], [0.689, 0.543], [0.678, 0.558], [0.674, 0.572], ..., [0.748, 0.543], [0.730, 0.531], [0.717, 0.529]]].</p>
+                </div>
+                <div class="card-image">
+                  <figure class="image">
+                    <img src="./static/documents/cat9-poly.jpeg" alt="curve-result" style="border-radius: 0;">
+                  </figure>
+                </div>
+                <div class="card-content" style="padding: 1rem;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #e0e0e0;">Segmentation Result</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="columns is-multiline">
+            <div class="column is-6">
+              <div class="card" style="border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); overflow: hidden; background: #2a2a2a; border: 1px solid #444;">
+                <div class="card-header" style="padding: 1rem; background: #333; border-bottom: 1px solid #444;">
+                  <!-- <p class="has-text-centered has-text-weight-semibold" style="color: #4a9eff; font-size: 1.1rem; margin: 0;"></p> -->
+                  <p class="has-text-centered" style="color: #e0e0e0; font-size: 0.9rem; margin: 0.5rem 0 0 0;"><b>User</b>: Give the polygon vertices of the stuff within the box region [0.372, 0.162, 0.784, 0.605].</p>
+                </div>
+                <div class="card-image">
+                  <figure class="image">
+                    <img src="./static/documents/stamp-box.jpg" alt="curve" style="border-radius: 0;">
+                  </figure>
+                </div>
+                <div class="card-content" style="padding: 1rem;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #e0e0e0;">Input Image</p>
+                </div>
+              </div>
+            </div>
+            <div class="column is-6">
+              <div class="card" style="border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); overflow: hidden; background: #2a2a2a; border: 1px solid #444;">
+                <div class="card-header" style="padding: 1rem; background: #333; border-bottom: 1px solid #444;">
+                  <!-- <p class="has-text-centered has-text-weight-semibold" style="color: #4a9eff; font-size: 1.1rem; margin: 0;">Smooth Contour Extraction</p> -->
+                  <p class="has-text-centered" style="color: #e0e0e0; font-size: 0.9rem; margin: 0.5rem 0 0 0;"><b>SimpleSeg</b>: The polygon vertices within that region are [[[0.773, 0.166], [0.765, 0.165], ..., [0.782, 0.185], [0.780, 0.173]]].</p>
+                </div>
+                <div class="card-image">
+                  <figure class="image">
+                    <img src="./static/documents/stamp-poly.jpeg" alt="curve-result" style="border-radius: 0;">
+                  </figure>
+                </div>
+                <div class="card-content" style="padding: 1rem;">
+                  <p class="has-text-centered has-text-weight-semibold" style="color: #e0e0e0;">Segmentation Result</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+  </section>
+
+  <section class="section">
+          <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3 has-text-centered" style="color: #222222; margin-bottom: 2rem;">Citation</h2>
+          <div class="content" style="background: linear-gradient(135deg, #2a2a2a 0%, #3a3a3a 100%); padding: 2rem; border-radius: 16px; box-shadow: 0 6px 24px rgba(0,0,0,0.25); border-left: 4px solid #4a9eff;">
+            <pre style="background: #1a1a1a; color: #e0e0e0; padding: 1.5rem; border-radius: 8px; font-family: 'Consolas', 'Monaco', 'Courier New', monospace; font-size: 0.9rem; line-height: 1.6; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word; margin: 0; text-align: left;"><code>@article{simpleseg,
+  title={Towards Pixel-Level VLM Perception via Simple Points Prediction},
+  author={Anonymous},
+  journal={arXiv preprint arXiv:2025.xxxxx},
+  year={2025}
+}</code></pre>
+          </div>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <script type="text/javascript" src="./static/slick/slick.js"></script>
+</body>
+
+</html>
